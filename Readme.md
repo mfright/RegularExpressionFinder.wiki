@@ -28,8 +28,13 @@
 4.検索した結果が「answer_(現在日時).txt」として以下のように出力されます。
 
 ----------------出力例------------------------------------------------------------------
+
 [ファイル名]May 29 21:54:14 fumidai kdumpctl: Starting kdump: [FAILED]
+
 [ファイル名]May 29 21:54:14 fumidai systemd: Failed to start Crash recovery kernel arming.
+
 [ファイル名]May 29 21:54:14 fumidai systemd: Unit kdump.service entered failed state.
+
 [ファイル名]May 29 21:54:14 fumidai systemd: kdump.service failed.
+
 ----------------------------------------------------------------------------------------
